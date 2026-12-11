@@ -1,2 +1,6 @@
 hello
+<<<<<<< HEAD
 line1
+=======
+line2
+>>>>>>> Added exp14.txt
